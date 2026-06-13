@@ -19,7 +19,7 @@
 
 ## 🔗 Connect With Me
 - Instagram: [@vicksimoon](https://www.instagram.com/vicksimoon)  
-- Facebook: Simon R Victor  
+- Facebook:  [@vicksimoon](https://web.facebook.com/vicksimoon)
 - Linktree: [Victor_Tech](https://linktr.ee/Victor_Tech)  
 
 ---
